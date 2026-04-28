@@ -1,0 +1,24 @@
+========== DEMO: small array (size = 10) ==========
+Original array:        [85, 96, 49, 45, 11, 51, 4, 11, 51, 31]
+After Bubble Sort:     [4, 11, 11, 31, 45, 49, 51, 51, 85, 96]
+After Quick  Sort:     [4, 11, 11, 31, 45, 49, 51, 51, 85, 96]
+Binary Search target = 49 -> index 5
+Binary Search target = -42 -> index -1  (-1 means not found)
+
+========== Individual timings ==========
+Small   (n=   10) | Bubble:     371608 ns | Quick:      14578 ns | Binary:     2098 ns
+Medium  (n=  100) | Bubble:     264840 ns | Quick:      51158 ns | Binary:     1094 ns
+Large   (n= 1000) | Bubble:    7128114 ns | Quick:     598436 ns | Binary:     2497 ns
+
+=========================================================
+           ALGORITHM PERFORMANCE EXPERIMENTS             
+=========================================================
+Size     | Bubble(rand)   | Bubble(sort)   | Quick(rand)    | Quick(sort)    | Bin(hit)     | Bin(miss)   
+---------+----------------+----------------+----------------+----------------+--------------+--------------
+10       | 13848          | 979            | 3346           | 1502           | 1201         | 325         
+100      | 46095          | 1332           | 38302          | 5117           | 1172         | 383         
+1000     | 3962548        | 14887          | 90245          | 260057         | 2278         | 748         
+10000    | 268064643      | 31993          | 888456         | 361003         | 1690         | 573         
+=========================================================
+All times are reported in nanoseconds (1 ms = 1 000 000 ns).
+
